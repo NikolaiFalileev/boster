@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Analysis and Entry Strategy: High-Concentrate Fertilizer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .brand-blue-dark { color: #006494; }
+        .brand-blue-medium { color: #0582CA; }
+        .brand-blue-light { color: #00A6FB; }
+        .brand-accent { color: #FBAF00; }
+        .bg-brand-blue-dark { background-color: #006494; }
+        .bg-brand-blue-medium { background-color: #0582CA; }
+        .bg-brand-blue-light { background-color: #00A6FB; }
+        .bg-brand-accent { background-color: #FBAF00; }
+        .border-brand-accent { border-color: #FBAF00; }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold brand-blue-dark mb-2">The Future of Crop Nutrition Efficiency</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">An analysis of market potential and entry strategy for an innovative super-concentrate.</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section id="puzzle" class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl font-bold brand-blue-dark mb-4">The Price Puzzle: $180 per Liter?</h2>
+                        <p class="text-gray-700 leading-relaxed">At first glance, the price seems high. But the real value is hidden in its unprecedented concentration. This product is a game-changer, shifting the focus from per-liter price to final application cost and logistical efficiency.</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center space-y-4">
+                        <div class="text-center p-6 bg-slate-100 rounded-xl w-full">
+                            <span class="text-6xl font-black brand-accent">$180</span>
+                            <span class="block text-xl font-medium text-gray-700">per 1 Liter of Concentrate</span>
+                        </div>
+                        <div class="text-5xl font-bold brand-blue-medium">&#11167;</div>
+                        <div class="text-center p-6 bg-slate-100 rounded-xl w-full">
+                            <span class="text-6xl font-black brand-blue-dark">$18</span>
+                            <span class="block text-xl font-medium text-gray-700">per 1 Hectare of Application</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="value">
+                <h2 class="text-3xl font-bold brand-blue-dark text-center mb-8">Unlocking the True Value</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center">
+                        <div class="text-5xl font-bold brand-blue-light mb-4">1 L</div>
+                        <p class="font-semibold text-lg text-gray-800">of Concentrate</p>
+                    </div>
+                    <div class="flex items-center justify-center text-4xl font-bold brand-blue-medium">&#10140;</div>
+                    <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center">
+                        <div class="text-5xl font-bold brand-blue-light mb-4">2000 L</div>
+                        <p class="font-semibold text-lg text-gray-800">of Ready Solution</p>
+                    </div>
+                </div>
+                 <p class="text-center mt-6 text-gray-600 max-w-2xl mx-auto">This unique formula allows for the treatment of 10 hectares with just one liter of concentrate, drastically reducing costs for logistics, storage, and application.</p>
+            </section>
+
+            <section id="comparison">
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <h2 class="text-3xl font-bold brand-blue-dark text-center mb-2">Competitive Edge in Numbers</h2>
+                    <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">When comparing the cost per hectare, our product demonstrates more than double the economic efficiency compared to popular alternatives.</p>
+                    <div class="chart-container">
+                        <canvas id="costComparisonChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="opportunity">
+                <h2 class="text-3xl font-bold brand-blue-dark text-center mb-8">Window of Opportunity in a Growing Market</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h3 class="text-2xl font-bold brand-blue-dark mb-4 text-center">Biostimulant Market Growth Forecast in RF</h3>
+                        <p class="text-center text-gray-600 mb-6">The market is poised for exponential growth, and effective solutions will be in higher demand than ever.</p>
+                        <div class="chart-container h-64 md:h-auto">
+                            <canvas id="marketGrowthChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col justify-center items-center text-center">
+                        <span class="text-6xl md:text-7xl font-black brand-accent">> $40M</span>
+                        <p class="mt-4 text-xl font-medium text-gray-700">Potential annual savings for Russian farmers using 200 tons of the product.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="challenge">
+                <h2 class="text-3xl font-bold brand-blue-dark text-center mb-8">The "Dilution Paradox": Turning Risk into Advantage</h2>
+                <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">The extreme concentration is both a strength and a challenge. The risk of mixing errors requires a new approach to training and support, creating an opportunity to build deep partnerships.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="bg-white rounded-2xl shadow p-6 text-center border-t-4 border-brand-accent">
+                        <div class="text-2xl mb-2">🔬</div>
+                        <h3 class="font-bold text-lg brand-blue-dark">High Concentration</h3>
+                        <p class="text-sm text-gray-600">Maximum efficiency</p>
+                    </div>
+                     <div class="text-2xl font-bold brand-blue-medium">&#10140;</div>
+                     <div class="bg-white rounded-2xl shadow p-6 text-center border-t-4 border-red-500">
+                        <div class="text-2xl mb-2">🤔</div>
+                        <h3 class="font-bold text-lg brand-blue-dark">Risk of Mixing Error</h3>
+                        <p class="text-sm text-gray-600">High precision required</p>
+                    </div>
+                    <div class="text-2xl font-bold brand-blue-medium">&#10140;</div>
+                    <div class="bg-white rounded-2xl shadow p-6 text-center border-t-4 border-green-500">
+                        <div class="text-2xl mb-2">🤝</div>
+                        <h3 class="font-bold text-lg brand-blue-dark">New Support Model</h3>
+                        <p class="text-sm text-gray-600">Clear protocols & training</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="strategy" class="bg-brand-blue-dark text-white rounded-2xl shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-center mb-8">The "Bridge of Trust" Strategy: A Path to Success</h2>
+                <p class="text-center text-slate-200 mb-10 max-w-3xl mx-auto">Our approach is built on three pillars that will turn market skepticism into confidence and long-term partnership.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-brand-blue-medium rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-4xl mb-4">🔬</div>
+                        <h3 class="text-xl font-bold mb-2">Prove</h3>
+                        <p class="text-slate-100">Conduct independent field trials in the target region to demonstrate ROI on local crops and soils.</p>
+                    </div>
+                    <div class="bg-brand-blue-medium rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-4xl mb-4">🛠️</div>
+                        <h3 class="text-xl font-bold mb-2">Simplify</h3>
+                        <p class="text-slate-100">Develop clear protocols, training videos, and simple dosing tools to minimize errors.</p>
+                    </div>
+                    <div class="bg-brand-blue-medium rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-4xl mb-4">🤝</div>
+                        <h3 class="text-xl font-bold mb-2">Partner</h3>
+                        <p class="text-slate-100">Focus on large agricultural holdings, emphasizing total cost of ownership and logistical benefits.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-gray-200">
+            <p class="text-sm text-gray-500">&copy; 2025 Analytical Report. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const commonChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        font: {
+                            family: "'Inter', sans-serif",
+                            size: 14,
+                        },
+                        color: '#374151'
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    },
+                    titleFont: { family: "'Inter', sans-serif", size: 14 },
+                    bodyFont: { family: "'Inter', sans-serif", size: 12 },
+                    backgroundColor: '#1f2937',
+                    titleColor: '#ffffff',
+                    bodyColor: '#ffffff',
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        font: { family: "'Inter', sans-serif", size: 12 },
+                        color: '#4b5563'
+                    },
+                    grid: {
+                        color: '#e5e7eb'
+                    }
+                },
+                x: {
+                    ticks: {
+                        font: { family: "'Inter', sans-serif", size: 12 },
+                        color: '#4b5563'
+                    },
+                    grid: {
+                        display: false
+                    }
+                }
+            }
+        };
+
+        const costComparisonCtx = document.getElementById('costComparisonChart').getContext('2d');
+        new Chart(costComparisonCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Your Product', 'Competitor (Valagro, avg.)'],
+                datasets: [{
+                    label: 'Cost per Hectare ($)',
+                    data: [18, 57.66],
+                    backgroundColor: [
+                        '#00A6FB',
+                        '#FBAF00'
+                    ],
+                    borderColor: [
+                        '#0582CA',
+                        '#d69600'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: { ...commonChartOptions }
+        });
+
+        const marketGrowthCtx = document.getElementById('marketGrowthChart').getContext('2d');
+        new Chart(marketGrowthCtx, {
+            type: 'line',
+            data: {
+                labels: ['2024', '2025', '2026', '2027', '2028', '2029', '2030'],
+                datasets: [{
+                    label: 'Market Volume (Billion RUB)',
+                    data: [7, 12.5, 18, 23.5, 29, 34.5, 40],
+                    fill: true,
+                    backgroundColor: 'rgba(0, 166, 251, 0.2)',
+                    borderColor: '#00A6FB',
+                    pointBackgroundColor: '#00A6FB',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#00A6FB',
+                    tension: 0.3
+                }]
+            },
+            options: { ...commonChartOptions }
+        });
+    </script>
+</body>
+</html>
